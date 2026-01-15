@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: linear-gradient(135deg, #ff758c, #ffb3a0, #f0c4);
+    background-size: 400% 400%;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    animation: bgmove 4s infinite ease-in-out;
+    overflow: hidden;
+}
+#container {
+    /* background-color: white;*/
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+
+    height: 560px;
+    width: 800px;
+    border-radius: 30px;
+    text-align: center;
+    /* box-shadow: 2px 2px 30px #cceffdfe;*/
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin: 30px;
+    font-family: "Caveat", cursieve;
+}
+#hi {
+    width: 50%;
+    height: 50%;
+    margin: 0;
+    padding-top: 10px;
+    justify-content: center;
+}
+h1 {
+    font-family: "Caveat", cursive;
+    font-size: 40px;
+    color: #ff2f3f;
+    padding: 10px;
+}
+.btn {
+    background-color: #ff8508;
+    border: none;
+    border-radius: 20px;
+    height: 55px;
+    width: 180px;
+    color: white;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+    padding: 2px;
+    text-decoration: none9;
+    animation: btnAnimation 1.5s infinite;
+}
+#icons {
+    margin: 5px;
+    padding: 20px;
+    letter-spacing: 5px;
+    animation: 2s ease-out;
+}
+button:active {
+    transform: scale(0.8);
+    background-color: #fcb8b8;
+}
+.rani {
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 50px;
+    color: balck;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+@keyframes btnAnimation {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(0.9);
+    }
+}
+@keyframes bgmove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
